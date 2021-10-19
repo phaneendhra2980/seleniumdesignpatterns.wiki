@@ -11,7 +11,9 @@ JavascriptExecutor js = (JavascriptExecutor) driver;
 js.executeScript(Script,Arguments);
 
 
-
+for e.g
+//Perform Click on LOGIN button using JavascriptExecutor		
+js.executeScript("arguments[0].click();", button);
 
 Script – The JavaScript to execute
 Arguments – The arguments to the script(Optional). May be empty.
