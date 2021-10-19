@@ -92,3 +92,10 @@ FluentWait uses two parameters mainly – timeout value and polling frequency. I
 As per the official Selenium documentation, it is suggested not to mix both Implicit waits and Explicit Waits. Mixing both of them can cause unpredictable wait times.
 
 Implicit wait is defined only once in the code. It will remain same throughout the driver object instance.
+
+
+### What happen if you mix both Thread.Sleep and WebDriver Waits in a Selenium Script?
+
+Thread.sleep() method can be used to pause the execution for specified time in milliseconds
+
+If we use WebDriver waits along with Thread.sleep() method then webdriver will hold the execution for specified time and then will follow other wait. Test execution time will become more, if we mix both waits.
