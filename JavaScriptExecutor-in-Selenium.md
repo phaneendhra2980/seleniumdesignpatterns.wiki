@@ -12,7 +12,8 @@ js.executeScript(Script,Arguments);
 
 
 for e.g
-//Perform Click on LOGIN button using JavascriptExecutor		
+//Perform Click on LOGIN button using JavascriptExecutor
+	
 js.executeScript("arguments[0].click();", button);
 
 Script – The JavaScript to execute
